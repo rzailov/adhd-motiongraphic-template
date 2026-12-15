@@ -43,5 +43,12 @@ export const LAYOUT = {
   PROGRESS_Y: 1426,
 } as const;
 
+/**
+ * Kolom desain berada di x 80–920 (pusat 500), sedangkan pusat kanvas 1080
+ * adalah x 540. Semua konten (scene, caption, chrome) digeser +40 px agar
+ * simetris kiri-kanan di layar HP.
+ */
+export const CONTENT_SHIFT_X = 40;
+
 export const shadow = (color: string = COLORS.navy, x = 6, y = 8) =>
   `${x}px ${y}px 0 ${color}`;

@@ -12,6 +12,7 @@ import {Caption} from './components/Caption';
 import {Chrome} from './components/Chrome';
 import {SCENES, TOTAL_FRAMES} from './data/timing';
 import {CLAMP} from './lib/anim';
+import {CONTENT_SHIFT_X} from './theme';
 import {S01Hook} from './scenes/S01Hook';
 import {S02Definisi} from './scenes/S02Definisi';
 import {S03Pola} from './scenes/S03Pola';
@@ -79,21 +80,33 @@ export const Video: FC = () => {
     <AbsoluteFill style={{backgroundColor: '#F7F1E3'}}>
       <Background />
 
-      {/* scenes */}
-      {SCENES.map((s, i) => {
-        const Scene = SCENE_COMPONENTS[s.id];
-        return (
-          <Sequence key={s.id} from={s.from} durationInFrames={s.duration}>
-            <SceneFade
-              duration={s.duration}
-              fadeIn={i > 0}
-              fadeOut={i < SCENES.length - 1}
-            >
-              <Scene />
-            </SceneFade>
-          </Sequence>
-        );
-      })}
+      {/* Semua konten (scene, caption, chrome) digeser +40 px agar berpusat di x=540 */}
+      <AbsoluteFill
+        style={{
+          transform: `translateX(${CONTENT_SHIFT_X}px)`,
+          overflow: 'hidden',
+        }}
+      >
+        {/* scenes */}
+        {SCENES.map((s, i) => {
+          const Scene = SCENE_COMPONENTS[s.id];
+          return (
+            <Sequence key={s.id} from={s.from} durationInFrames={s.duration}>
+              <SceneFade
+                duration={s.duration}
+                fadeIn={i > 0}
+                fadeOut={i < SCENES.length - 1}
+              >
+                <Scene />
+              </SceneFade>
+            </Sequence>
+          );
+        })}
+
+        {/* overlays */}
+        <Caption />
+        <Chrome />
+      </AbsoluteFill>
 
       {/* voice-over per scene */}
       {SCENES.map((s) => (
@@ -109,10 +122,6 @@ export const Video: FC = () => {
 
       {/* music bed */}
       <Audio src={staticFile('audio/music.wav')} volume={(f) => musicVolume(f)} />
-
-      {/* overlays */}
-      <Caption />
-      <Chrome />
 
       {/* subtle film grain/vignette would go here; kept clean for legibility */}
       <AbsoluteFill
