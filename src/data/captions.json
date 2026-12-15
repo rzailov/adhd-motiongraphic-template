@@ -1,0 +1,2126 @@
+{
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "audio": "audio/vo/vo-01.mp3",
+      "durationMs": 6408,
+      "words": [
+        {
+          "text": "Sulit",
+          "startMs": 100,
+          "endMs": 431.46
+        },
+        {
+          "text": "fokus",
+          "startMs": 431.46,
+          "endMs": 971.25
+        },
+        {
+          "text": "mudah",
+          "startMs": 1207.96,
+          "endMs": 1463.63
+        },
+        {
+          "text": "teralih",
+          "startMs": 1463.62,
+          "endMs": 2012.87
+        },
+        {
+          "text": "atau",
+          "startMs": 2249.62,
+          "endMs": 2495.83
+        },
+        {
+          "text": "sering",
+          "startMs": 2495.83,
+          "endMs": 2751.5
+        },
+        {
+          "text": "menunda",
+          "startMs": 2751.5,
+          "endMs": 3253.38
+        },
+        {
+          "text": "Mungkin",
+          "startMs": 3875.75,
+          "endMs": 4207.21
+        },
+        {
+          "text": "itu",
+          "startMs": 4207.21,
+          "endMs": 4491.29
+        },
+        {
+          "text": "bukan",
+          "startMs": 4491.29,
+          "endMs": 4832.21
+        },
+        {
+          "text": "sekadar",
+          "startMs": 4832.21,
+          "endMs": 5211
+        },
+        {
+          "text": "malas",
+          "startMs": 5211,
+          "endMs": 5779.17
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Sulit fokus, mudah teralih,",
+          "startMs": 100,
+          "endMs": 2012.87,
+          "words": [
+            {
+              "text": "Sulit",
+              "startMs": 100,
+              "endMs": 431.46,
+              "emph": false
+            },
+            {
+              "text": "fokus,",
+              "startMs": 431.46,
+              "endMs": 971.25,
+              "emph": true
+            },
+            {
+              "text": "mudah",
+              "startMs": 1207.96,
+              "endMs": 1463.63,
+              "emph": false
+            },
+            {
+              "text": "teralih,",
+              "startMs": 1463.62,
+              "endMs": 2012.87,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "atau sering menunda?",
+          "startMs": 2249.62,
+          "endMs": 3253.38,
+          "words": [
+            {
+              "text": "atau",
+              "startMs": 2249.62,
+              "endMs": 2495.83,
+              "emph": false
+            },
+            {
+              "text": "sering",
+              "startMs": 2495.83,
+              "endMs": 2751.5,
+              "emph": false
+            },
+            {
+              "text": "menunda?",
+              "startMs": 2751.5,
+              "endMs": 3253.38,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Mungkin itu bukan sekadar malas.",
+          "startMs": 3875.75,
+          "endMs": 5779.17,
+          "words": [
+            {
+              "text": "Mungkin",
+              "startMs": 3875.75,
+              "endMs": 4207.21,
+              "emph": false
+            },
+            {
+              "text": "itu",
+              "startMs": 4207.21,
+              "endMs": 4491.29,
+              "emph": false
+            },
+            {
+              "text": "bukan",
+              "startMs": 4491.29,
+              "endMs": 4832.21,
+              "emph": true
+            },
+            {
+              "text": "sekadar",
+              "startMs": 4832.21,
+              "endMs": 5211,
+              "emph": false
+            },
+            {
+              "text": "malas.",
+              "startMs": 5211,
+              "endMs": 5779.17,
+              "emph": true
+            }
+          ]
+        }
+      ]
+    },
+    "definisi": {
+      "audio": "audio/vo/vo-02.mp3",
+      "durationMs": 9552,
+      "words": [
+        {
+          "text": "ADHD",
+          "startMs": 100,
+          "endMs": 620.8399999999999
+        },
+        {
+          "text": "adalah",
+          "startMs": 620.83,
+          "endMs": 923.8700000000001
+        },
+        {
+          "text": "kondisi",
+          "startMs": 923.88,
+          "endMs": 1293.17
+        },
+        {
+          "text": "perkembangan",
+          "startMs": 1293.17,
+          "endMs": 1681.42
+        },
+        {
+          "text": "saraf",
+          "startMs": 1681.46,
+          "endMs": 2031.8400000000001
+        },
+        {
+          "text": "yang",
+          "startMs": 2031.83,
+          "endMs": 2117.04
+        },
+        {
+          "text": "memengaruhi",
+          "startMs": 2117.04,
+          "endMs": 2562.12
+        },
+        {
+          "text": "cara",
+          "startMs": 2562.12,
+          "endMs": 2817.79
+        },
+        {
+          "text": "otak",
+          "startMs": 2817.79,
+          "endMs": 3130.29
+        },
+        {
+          "text": "mengatur",
+          "startMs": 3130.29,
+          "endMs": 3414.37
+        },
+        {
+          "text": "perhatian",
+          "startMs": 3414.38,
+          "endMs": 4001.5
+        },
+        {
+          "text": "energi",
+          "startMs": 4285.62,
+          "endMs": 4882.2
+        },
+        {
+          "text": "dan",
+          "startMs": 5100,
+          "endMs": 5298.88
+        },
+        {
+          "text": "impuls",
+          "startMs": 5298.88,
+          "endMs": 5999.63
+        },
+        {
+          "text": "Bisa",
+          "startMs": 6621.96,
+          "endMs": 6962.88
+        },
+        {
+          "text": "dialami",
+          "startMs": 6962.88,
+          "endMs": 7379.55
+        },
+        {
+          "text": "anak-anak",
+          "startMs": 7379.54,
+          "endMs": 7928.79
+        },
+        {
+          "text": "hingga",
+          "startMs": 7928.79,
+          "endMs": 8326.5
+        },
+        {
+          "text": "dewasa",
+          "startMs": 8326.5,
+          "endMs": 8913.62
+        }
+      ],
+      "phrases": [
+        {
+          "text": "ADHD adalah kondisi perkembangan saraf",
+          "startMs": 100,
+          "endMs": 2031.8400000000001,
+          "words": [
+            {
+              "text": "ADHD",
+              "startMs": 100,
+              "endMs": 620.8399999999999,
+              "emph": true
+            },
+            {
+              "text": "adalah",
+              "startMs": 620.83,
+              "endMs": 923.8700000000001,
+              "emph": false
+            },
+            {
+              "text": "kondisi",
+              "startMs": 923.88,
+              "endMs": 1293.17,
+              "emph": false
+            },
+            {
+              "text": "perkembangan",
+              "startMs": 1293.17,
+              "endMs": 1681.42,
+              "emph": true
+            },
+            {
+              "text": "saraf",
+              "startMs": 1681.46,
+              "endMs": 2031.8400000000001,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "yang memengaruhi cara otak mengatur",
+          "startMs": 2031.83,
+          "endMs": 3414.37,
+          "words": [
+            {
+              "text": "yang",
+              "startMs": 2031.83,
+              "endMs": 2117.04,
+              "emph": false
+            },
+            {
+              "text": "memengaruhi",
+              "startMs": 2117.04,
+              "endMs": 2562.12,
+              "emph": false
+            },
+            {
+              "text": "cara",
+              "startMs": 2562.12,
+              "endMs": 2817.79,
+              "emph": false
+            },
+            {
+              "text": "otak",
+              "startMs": 2817.79,
+              "endMs": 3130.29,
+              "emph": false
+            },
+            {
+              "text": "mengatur",
+              "startMs": 3130.29,
+              "endMs": 3414.37,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "perhatian, energi, dan impuls.",
+          "startMs": 3414.38,
+          "endMs": 5999.63,
+          "words": [
+            {
+              "text": "perhatian,",
+              "startMs": 3414.38,
+              "endMs": 4001.5,
+              "emph": true
+            },
+            {
+              "text": "energi,",
+              "startMs": 4285.62,
+              "endMs": 4882.2,
+              "emph": true
+            },
+            {
+              "text": "dan",
+              "startMs": 5100,
+              "endMs": 5298.88,
+              "emph": false
+            },
+            {
+              "text": "impuls.",
+              "startMs": 5298.88,
+              "endMs": 5999.63,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Bisa dialami anak-anak hingga dewasa.",
+          "startMs": 6621.96,
+          "endMs": 8913.62,
+          "words": [
+            {
+              "text": "Bisa",
+              "startMs": 6621.96,
+              "endMs": 6962.88,
+              "emph": false
+            },
+            {
+              "text": "dialami",
+              "startMs": 6962.88,
+              "endMs": 7379.55,
+              "emph": false
+            },
+            {
+              "text": "anak-anak",
+              "startMs": 7379.54,
+              "endMs": 7928.79,
+              "emph": true
+            },
+            {
+              "text": "hingga",
+              "startMs": 7928.79,
+              "endMs": 8326.5,
+              "emph": false
+            },
+            {
+              "text": "dewasa.",
+              "startMs": 8326.5,
+              "endMs": 8913.62,
+              "emph": true
+            }
+          ]
+        }
+      ]
+    },
+    "pola": {
+      "audio": "audio/vo/vo-03.mp3",
+      "durationMs": 19320,
+      "words": [
+        {
+          "text": "Ada",
+          "startMs": 100,
+          "endMs": 365.17
+        },
+        {
+          "text": "tiga",
+          "startMs": 365.17,
+          "endMs": 687.13
+        },
+        {
+          "text": "pola",
+          "startMs": 687.12,
+          "endMs": 999.62
+        },
+        {
+          "text": "utama",
+          "startMs": 999.62,
+          "endMs": 1567.79
+        },
+        {
+          "text": "Pertama",
+          "startMs": 2190.17,
+          "endMs": 2824.63
+        },
+        {
+          "text": "inatentif",
+          "startMs": 3061.38,
+          "endMs": 3837.88
+        },
+        {
+          "text": "sulit",
+          "startMs": 4055.67,
+          "endMs": 4368.17
+        },
+        {
+          "text": "fokus",
+          "startMs": 4368.17,
+          "endMs": 4917.42
+        },
+        {
+          "text": "mudah",
+          "startMs": 5154.17,
+          "endMs": 5419.34
+        },
+        {
+          "text": "lupa",
+          "startMs": 5419.33,
+          "endMs": 5656.04
+        },
+        {
+          "text": "detail",
+          "startMs": 5656.04,
+          "endMs": 6139
+        },
+        {
+          "text": "sering",
+          "startMs": 6337.88,
+          "endMs": 6688.26
+        },
+        {
+          "text": "kehilangan",
+          "startMs": 6688.25,
+          "endMs": 7161.75
+        },
+        {
+          "text": "barang",
+          "startMs": 7161.75,
+          "endMs": 7625.75
+        },
+        {
+          "text": "Kedua",
+          "startMs": 8260.21,
+          "endMs": 8781.039999999999
+        },
+        {
+          "text": "hiperaktif-impulsif",
+          "startMs": 9027.29,
+          "endMs": 10372
+        },
+        {
+          "text": "gelisah",
+          "startMs": 10637.12,
+          "endMs": 11176.91
+        },
+        {
+          "text": "banyak",
+          "startMs": 11461,
+          "endMs": 11773.5
+        },
+        {
+          "text": "bicara",
+          "startMs": 11773.5,
+          "endMs": 12303.79
+        },
+        {
+          "text": "bertindak",
+          "startMs": 12521.58,
+          "endMs": 13032.96
+        },
+        {
+          "text": "sebelum",
+          "startMs": 13032.96,
+          "endMs": 13411.75
+        },
+        {
+          "text": "berpikir",
+          "startMs": 13411.75,
+          "endMs": 13961
+        },
+        {
+          "text": "Ketiga",
+          "startMs": 14595.46,
+          "endMs": 15201.5
+        },
+        {
+          "text": "gabungan",
+          "startMs": 15457.21,
+          "endMs": 15949.63
+        },
+        {
+          "text": "keduanya",
+          "startMs": 15949.62,
+          "endMs": 16631.45
+        },
+        {
+          "text": "Tiap",
+          "startMs": 17265.92,
+          "endMs": 17502.67
+        },
+        {
+          "text": "orang",
+          "startMs": 17502.67,
+          "endMs": 17805.67
+        },
+        {
+          "text": "bisa",
+          "startMs": 17805.67,
+          "endMs": 18127.629999999997
+        },
+        {
+          "text": "berbeda",
+          "startMs": 18127.67,
+          "endMs": 18676.92
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Ada tiga pola utama.",
+          "startMs": 100,
+          "endMs": 1567.79,
+          "words": [
+            {
+              "text": "Ada",
+              "startMs": 100,
+              "endMs": 365.17,
+              "emph": false
+            },
+            {
+              "text": "tiga",
+              "startMs": 365.17,
+              "endMs": 687.13,
+              "emph": true
+            },
+            {
+              "text": "pola",
+              "startMs": 687.12,
+              "endMs": 999.62,
+              "emph": true
+            },
+            {
+              "text": "utama.",
+              "startMs": 999.62,
+              "endMs": 1567.79,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Pertama, inatentif: sulit fokus,",
+          "startMs": 2190.17,
+          "endMs": 4917.42,
+          "words": [
+            {
+              "text": "Pertama,",
+              "startMs": 2190.17,
+              "endMs": 2824.63,
+              "emph": false
+            },
+            {
+              "text": "inatentif:",
+              "startMs": 3061.38,
+              "endMs": 3837.88,
+              "emph": true
+            },
+            {
+              "text": "sulit",
+              "startMs": 4055.67,
+              "endMs": 4368.17,
+              "emph": false
+            },
+            {
+              "text": "fokus,",
+              "startMs": 4368.17,
+              "endMs": 4917.42,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "mudah lupa detail, sering",
+          "startMs": 5154.17,
+          "endMs": 6688.26,
+          "words": [
+            {
+              "text": "mudah",
+              "startMs": 5154.17,
+              "endMs": 5419.34,
+              "emph": false
+            },
+            {
+              "text": "lupa",
+              "startMs": 5419.33,
+              "endMs": 5656.04,
+              "emph": false
+            },
+            {
+              "text": "detail,",
+              "startMs": 5656.04,
+              "endMs": 6139,
+              "emph": false
+            },
+            {
+              "text": "sering",
+              "startMs": 6337.88,
+              "endMs": 6688.26,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "kehilangan barang.",
+          "startMs": 6688.25,
+          "endMs": 7625.75,
+          "words": [
+            {
+              "text": "kehilangan",
+              "startMs": 6688.25,
+              "endMs": 7161.75,
+              "emph": false
+            },
+            {
+              "text": "barang.",
+              "startMs": 7161.75,
+              "endMs": 7625.75,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Kedua, hiperaktif-impulsif: gelisah,",
+          "startMs": 8260.21,
+          "endMs": 11176.91,
+          "words": [
+            {
+              "text": "Kedua,",
+              "startMs": 8260.21,
+              "endMs": 8781.039999999999,
+              "emph": false
+            },
+            {
+              "text": "hiperaktif-impulsif:",
+              "startMs": 9027.29,
+              "endMs": 10372,
+              "emph": true
+            },
+            {
+              "text": "gelisah,",
+              "startMs": 10637.12,
+              "endMs": 11176.91,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "banyak bicara, bertindak",
+          "startMs": 11461,
+          "endMs": 13032.96,
+          "words": [
+            {
+              "text": "banyak",
+              "startMs": 11461,
+              "endMs": 11773.5,
+              "emph": false
+            },
+            {
+              "text": "bicara,",
+              "startMs": 11773.5,
+              "endMs": 12303.79,
+              "emph": false
+            },
+            {
+              "text": "bertindak",
+              "startMs": 12521.58,
+              "endMs": 13032.96,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "sebelum berpikir.",
+          "startMs": 13032.96,
+          "endMs": 13961,
+          "words": [
+            {
+              "text": "sebelum",
+              "startMs": 13032.96,
+              "endMs": 13411.75,
+              "emph": false
+            },
+            {
+              "text": "berpikir.",
+              "startMs": 13411.75,
+              "endMs": 13961,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Ketiga, gabungan keduanya.",
+          "startMs": 14595.46,
+          "endMs": 16631.45,
+          "words": [
+            {
+              "text": "Ketiga,",
+              "startMs": 14595.46,
+              "endMs": 15201.5,
+              "emph": false
+            },
+            {
+              "text": "gabungan",
+              "startMs": 15457.21,
+              "endMs": 15949.63,
+              "emph": true
+            },
+            {
+              "text": "keduanya.",
+              "startMs": 15949.62,
+              "endMs": 16631.45,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Tiap orang bisa berbeda.",
+          "startMs": 17265.92,
+          "endMs": 18676.92,
+          "words": [
+            {
+              "text": "Tiap",
+              "startMs": 17265.92,
+              "endMs": 17502.67,
+              "emph": false
+            },
+            {
+              "text": "orang",
+              "startMs": 17502.67,
+              "endMs": 17805.67,
+              "emph": false
+            },
+            {
+              "text": "bisa",
+              "startMs": 17805.67,
+              "endMs": 18127.629999999997,
+              "emph": false
+            },
+            {
+              "text": "berbeda.",
+              "startMs": 18127.67,
+              "endMs": 18676.92,
+              "emph": true
+            }
+          ]
+        }
+      ]
+    },
+    "fokus": {
+      "audio": "audio/vo/vo-04.mp3",
+      "durationMs": 11088,
+      "words": [
+        {
+          "text": "Ingat",
+          "startMs": 100,
+          "endMs": 488.25
+        },
+        {
+          "text": "ADHD",
+          "startMs": 838.62,
+          "endMs": 1283.71
+        },
+        {
+          "text": "bukan",
+          "startMs": 1283.71,
+          "endMs": 1548.88
+        },
+        {
+          "text": "berarti",
+          "startMs": 1548.88,
+          "endMs": 1937.13
+        },
+        {
+          "text": "tidak",
+          "startMs": 1937.12,
+          "endMs": 2202.29
+        },
+        {
+          "text": "bisa",
+          "startMs": 2202.29,
+          "endMs": 2401.12
+        },
+        {
+          "text": "fokus",
+          "startMs": 2401.12,
+          "endMs": 2760.95
+        },
+        {
+          "text": "sama",
+          "startMs": 2761,
+          "endMs": 2988.25
+        },
+        {
+          "text": "sekali",
+          "startMs": 2988.25,
+          "endMs": 3471.21
+        },
+        {
+          "text": "Banyak",
+          "startMs": 4093.54,
+          "endMs": 4396.58
+        },
+        {
+          "text": "orang",
+          "startMs": 4396.58,
+          "endMs": 4690.12
+        },
+        {
+          "text": "dengan",
+          "startMs": 4690.17,
+          "endMs": 4926.88
+        },
+        {
+          "text": "ADHD",
+          "startMs": 4926.88,
+          "endMs": 5457.21
+        },
+        {
+          "text": "bisa",
+          "startMs": 5457.21,
+          "endMs": 5703.42
+        },
+        {
+          "text": "sangat",
+          "startMs": 5703.42,
+          "endMs": 5949.63
+        },
+        {
+          "text": "tenggelam",
+          "startMs": 5949.62,
+          "endMs": 6309.45
+        },
+        {
+          "text": "pada",
+          "startMs": 6309.46,
+          "endMs": 6555.67
+        },
+        {
+          "text": "hal",
+          "startMs": 6555.67,
+          "endMs": 6773.46
+        },
+        {
+          "text": "yang",
+          "startMs": 6773.5,
+          "endMs": 6915.54
+        },
+        {
+          "text": "menarik",
+          "startMs": 6915.54,
+          "endMs": 7265.92
+        },
+        {
+          "text": "Namun",
+          "startMs": 7900.38,
+          "endMs": 8373.880000000001
+        },
+        {
+          "text": "ini",
+          "startMs": 8695.83,
+          "endMs": 8913.62
+        },
+        {
+          "text": "bukan",
+          "startMs": 8913.62,
+          "endMs": 9207.160000000002
+        },
+        {
+          "text": "patokan",
+          "startMs": 9207.21,
+          "endMs": 9604.919999999998
+        },
+        {
+          "text": "diagnosis",
+          "startMs": 9604.92,
+          "endMs": 10438.25
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Ingat, ADHD bukan berarti",
+          "startMs": 100,
+          "endMs": 1937.13,
+          "words": [
+            {
+              "text": "Ingat,",
+              "startMs": 100,
+              "endMs": 488.25,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 838.62,
+              "endMs": 1283.71,
+              "emph": true
+            },
+            {
+              "text": "bukan",
+              "startMs": 1283.71,
+              "endMs": 1548.88,
+              "emph": false
+            },
+            {
+              "text": "berarti",
+              "startMs": 1548.88,
+              "endMs": 1937.13,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "tidak bisa fokus sama sekali.",
+          "startMs": 1937.12,
+          "endMs": 3471.21,
+          "words": [
+            {
+              "text": "tidak",
+              "startMs": 1937.12,
+              "endMs": 2202.29,
+              "emph": false
+            },
+            {
+              "text": "bisa",
+              "startMs": 2202.29,
+              "endMs": 2401.12,
+              "emph": false
+            },
+            {
+              "text": "fokus",
+              "startMs": 2401.12,
+              "endMs": 2760.95,
+              "emph": false
+            },
+            {
+              "text": "sama",
+              "startMs": 2761,
+              "endMs": 2988.25,
+              "emph": false
+            },
+            {
+              "text": "sekali.",
+              "startMs": 2988.25,
+              "endMs": 3471.21,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Banyak orang dengan ADHD",
+          "startMs": 4093.54,
+          "endMs": 5457.21,
+          "words": [
+            {
+              "text": "Banyak",
+              "startMs": 4093.54,
+              "endMs": 4396.58,
+              "emph": false
+            },
+            {
+              "text": "orang",
+              "startMs": 4396.58,
+              "endMs": 4690.12,
+              "emph": false
+            },
+            {
+              "text": "dengan",
+              "startMs": 4690.17,
+              "endMs": 4926.88,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 4926.88,
+              "endMs": 5457.21,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "bisa sangat tenggelam pada hal yang menarik.",
+          "startMs": 5457.21,
+          "endMs": 7265.92,
+          "words": [
+            {
+              "text": "bisa",
+              "startMs": 5457.21,
+              "endMs": 5703.42,
+              "emph": false
+            },
+            {
+              "text": "sangat",
+              "startMs": 5703.42,
+              "endMs": 5949.63,
+              "emph": false
+            },
+            {
+              "text": "tenggelam",
+              "startMs": 5949.62,
+              "endMs": 6309.45,
+              "emph": true
+            },
+            {
+              "text": "pada",
+              "startMs": 6309.46,
+              "endMs": 6555.67,
+              "emph": false
+            },
+            {
+              "text": "hal",
+              "startMs": 6555.67,
+              "endMs": 6773.46,
+              "emph": false
+            },
+            {
+              "text": "yang",
+              "startMs": 6773.5,
+              "endMs": 6915.54,
+              "emph": false
+            },
+            {
+              "text": "menarik.",
+              "startMs": 6915.54,
+              "endMs": 7265.92,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "Namun, ini bukan patokan diagnosis.",
+          "startMs": 7900.38,
+          "endMs": 10438.25,
+          "words": [
+            {
+              "text": "Namun,",
+              "startMs": 7900.38,
+              "endMs": 8373.880000000001,
+              "emph": false
+            },
+            {
+              "text": "ini",
+              "startMs": 8695.83,
+              "endMs": 8913.62,
+              "emph": false
+            },
+            {
+              "text": "bukan",
+              "startMs": 8913.62,
+              "endMs": 9207.160000000002,
+              "emph": true
+            },
+            {
+              "text": "patokan",
+              "startMs": 9207.21,
+              "endMs": 9604.919999999998,
+              "emph": true
+            },
+            {
+              "text": "diagnosis.",
+              "startMs": 9604.92,
+              "endMs": 10438.25,
+              "emph": true
+            }
+          ]
+        }
+      ]
+    },
+    "evaluasi": {
+      "audio": "audio/vo/vo-05.mp3",
+      "durationMs": 13344,
+      "words": [
+        {
+          "text": "Gejala",
+          "startMs": 100,
+          "endMs": 535.62
+        },
+        {
+          "text": "ADHD",
+          "startMs": 535.62,
+          "endMs": 1018.55
+        },
+        {
+          "text": "muncul",
+          "startMs": 1018.54,
+          "endMs": 1387.87
+        },
+        {
+          "text": "sebelum",
+          "startMs": 1387.88,
+          "endMs": 1662.5
+        },
+        {
+          "text": "usia",
+          "startMs": 1662.5,
+          "endMs": 1956.04
+        },
+        {
+          "text": "dua",
+          "startMs": 1956.04,
+          "endMs": 2192.79
+        },
+        {
+          "text": "belas",
+          "startMs": 2192.79,
+          "endMs": 2372.71
+        },
+        {
+          "text": "tahun",
+          "startMs": 2372.71,
+          "endMs": 2770.42
+        },
+        {
+          "text": "berlangsung",
+          "startMs": 3026.12,
+          "endMs": 3442.79
+        },
+        {
+          "text": "lama",
+          "startMs": 3442.79,
+          "endMs": 3868.91
+        },
+        {
+          "text": "dan",
+          "startMs": 4067.79,
+          "endMs": 4228.79
+        },
+        {
+          "text": "mengganggu",
+          "startMs": 4228.79,
+          "endMs": 4607.58
+        },
+        {
+          "text": "sekolah",
+          "startMs": 4607.58,
+          "endMs": 5081.08
+        },
+        {
+          "text": "pekerjaan",
+          "startMs": 5298.88,
+          "endMs": 6047
+        },
+        {
+          "text": "serta",
+          "startMs": 6198.5,
+          "endMs": 6548.88
+        },
+        {
+          "text": "hubungan",
+          "startMs": 6548.88,
+          "endMs": 7154.92
+        },
+        {
+          "text": "Diagnosis",
+          "startMs": 7777.29,
+          "endMs": 8383.33
+        },
+        {
+          "text": "ditegakkan",
+          "startMs": 8383.33,
+          "endMs": 8818.95
+        },
+        {
+          "text": "psikolog",
+          "startMs": 8818.96,
+          "endMs": 9254.539999999999
+        },
+        {
+          "text": "atau",
+          "startMs": 9254.54,
+          "endMs": 9557.580000000002
+        },
+        {
+          "text": "psikiater",
+          "startMs": 9557.58,
+          "endMs": 10097.33
+        },
+        {
+          "text": "lewat",
+          "startMs": 10097.33,
+          "endMs": 10343.539999999999
+        },
+        {
+          "text": "evaluasi",
+          "startMs": 10343.54,
+          "endMs": 10864.37
+        },
+        {
+          "text": "menyeluruh",
+          "startMs": 10864.38,
+          "endMs": 11413.63
+        },
+        {
+          "text": "bukan",
+          "startMs": 11640.92,
+          "endMs": 11896.59
+        },
+        {
+          "text": "kuis",
+          "startMs": 11896.58,
+          "endMs": 12180.66
+        },
+        {
+          "text": "internet",
+          "startMs": 12180.67,
+          "endMs": 12710.96
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Gejala ADHD muncul",
+          "startMs": 100,
+          "endMs": 1387.87,
+          "words": [
+            {
+              "text": "Gejala",
+              "startMs": 100,
+              "endMs": 535.62,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 535.62,
+              "endMs": 1018.55,
+              "emph": true
+            },
+            {
+              "text": "muncul",
+              "startMs": 1018.54,
+              "endMs": 1387.87,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "sebelum usia dua belas tahun,",
+          "startMs": 1387.88,
+          "endMs": 2770.42,
+          "words": [
+            {
+              "text": "sebelum",
+              "startMs": 1387.88,
+              "endMs": 1662.5,
+              "emph": false
+            },
+            {
+              "text": "usia",
+              "startMs": 1662.5,
+              "endMs": 1956.04,
+              "emph": false
+            },
+            {
+              "text": "dua",
+              "startMs": 1956.04,
+              "endMs": 2192.79,
+              "emph": true
+            },
+            {
+              "text": "belas",
+              "startMs": 2192.79,
+              "endMs": 2372.71,
+              "emph": true
+            },
+            {
+              "text": "tahun,",
+              "startMs": 2372.71,
+              "endMs": 2770.42,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "berlangsung lama, dan mengganggu",
+          "startMs": 3026.12,
+          "endMs": 4607.58,
+          "words": [
+            {
+              "text": "berlangsung",
+              "startMs": 3026.12,
+              "endMs": 3442.79,
+              "emph": true
+            },
+            {
+              "text": "lama,",
+              "startMs": 3442.79,
+              "endMs": 3868.91,
+              "emph": true
+            },
+            {
+              "text": "dan",
+              "startMs": 4067.79,
+              "endMs": 4228.79,
+              "emph": false
+            },
+            {
+              "text": "mengganggu",
+              "startMs": 4228.79,
+              "endMs": 4607.58,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "sekolah, pekerjaan,",
+          "startMs": 4607.58,
+          "endMs": 6047,
+          "words": [
+            {
+              "text": "sekolah,",
+              "startMs": 4607.58,
+              "endMs": 5081.08,
+              "emph": true
+            },
+            {
+              "text": "pekerjaan,",
+              "startMs": 5298.88,
+              "endMs": 6047,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "serta hubungan.",
+          "startMs": 6198.5,
+          "endMs": 7154.92,
+          "words": [
+            {
+              "text": "serta",
+              "startMs": 6198.5,
+              "endMs": 6548.88,
+              "emph": false
+            },
+            {
+              "text": "hubungan.",
+              "startMs": 6548.88,
+              "endMs": 7154.92,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Diagnosis ditegakkan psikolog",
+          "startMs": 7777.29,
+          "endMs": 9254.539999999999,
+          "words": [
+            {
+              "text": "Diagnosis",
+              "startMs": 7777.29,
+              "endMs": 8383.33,
+              "emph": false
+            },
+            {
+              "text": "ditegakkan",
+              "startMs": 8383.33,
+              "endMs": 8818.95,
+              "emph": false
+            },
+            {
+              "text": "psikolog",
+              "startMs": 8818.96,
+              "endMs": 9254.539999999999,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "atau psikiater lewat",
+          "startMs": 9254.54,
+          "endMs": 10343.539999999999,
+          "words": [
+            {
+              "text": "atau",
+              "startMs": 9254.54,
+              "endMs": 9557.580000000002,
+              "emph": false
+            },
+            {
+              "text": "psikiater",
+              "startMs": 9557.58,
+              "endMs": 10097.33,
+              "emph": true
+            },
+            {
+              "text": "lewat",
+              "startMs": 10097.33,
+              "endMs": 10343.539999999999,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "evaluasi menyeluruh, bukan kuis internet.",
+          "startMs": 10343.54,
+          "endMs": 12710.96,
+          "words": [
+            {
+              "text": "evaluasi",
+              "startMs": 10343.54,
+              "endMs": 10864.37,
+              "emph": true
+            },
+            {
+              "text": "menyeluruh,",
+              "startMs": 10864.38,
+              "endMs": 11413.63,
+              "emph": true
+            },
+            {
+              "text": "bukan",
+              "startMs": 11640.92,
+              "endMs": 11896.59,
+              "emph": false
+            },
+            {
+              "text": "kuis",
+              "startMs": 11896.58,
+              "endMs": 12180.66,
+              "emph": false
+            },
+            {
+              "text": "internet.",
+              "startMs": 12180.67,
+              "endMs": 12710.96,
+              "emph": false
+            }
+          ]
+        }
+      ]
+    },
+    "dukungan": {
+      "audio": "audio/vo/vo-06.mp3",
+      "durationMs": 12192,
+      "words": [
+        {
+          "text": "Kabar",
+          "startMs": 100,
+          "endMs": 374.62
+        },
+        {
+          "text": "baiknya",
+          "startMs": 374.62,
+          "endMs": 933.33
+        },
+        {
+          "text": "ADHD",
+          "startMs": 1198.5,
+          "endMs": 1671.9499999999998
+        },
+        {
+          "text": "bisa",
+          "startMs": 1671.96,
+          "endMs": 1993.92
+        },
+        {
+          "text": "dikelola",
+          "startMs": 1993.96,
+          "endMs": 2628.42
+        },
+        {
+          "text": "Dukungan",
+          "startMs": 3250.75,
+          "endMs": 3676.87
+        },
+        {
+          "text": "perilaku",
+          "startMs": 3676.88,
+          "endMs": 4254.55
+        },
+        {
+          "text": "penyesuaian",
+          "startMs": 4500.75,
+          "endMs": 5059.46
+        },
+        {
+          "text": "di",
+          "startMs": 5059.46,
+          "endMs": 5116.29
+        },
+        {
+          "text": "sekolah",
+          "startMs": 5116.29,
+          "endMs": 5447.71
+        },
+        {
+          "text": "atau",
+          "startMs": 5447.71,
+          "endMs": 5712.88
+        },
+        {
+          "text": "kerja",
+          "startMs": 5712.88,
+          "endMs": 6176.88
+        },
+        {
+          "text": "keterampilan",
+          "startMs": 6423.12,
+          "endMs": 6915.54
+        },
+        {
+          "text": "mengatur",
+          "startMs": 6915.54,
+          "endMs": 7218.54
+        },
+        {
+          "text": "diri",
+          "startMs": 7218.54,
+          "endMs": 7616.25
+        },
+        {
+          "text": "dan",
+          "startMs": 7881.46,
+          "endMs": 8042.42
+        },
+        {
+          "text": "obat",
+          "startMs": 8042.42,
+          "endMs": 8335.960000000001
+        },
+        {
+          "text": "sesuai",
+          "startMs": 8336,
+          "endMs": 8620.08
+        },
+        {
+          "text": "resep",
+          "startMs": 8620.08,
+          "endMs": 8885.2
+        },
+        {
+          "text": "dokter",
+          "startMs": 8885.21,
+          "endMs": 9159.83
+        },
+        {
+          "text": "membantu",
+          "startMs": 9159.83,
+          "endMs": 9538.62
+        },
+        {
+          "text": "penyandang",
+          "startMs": 9538.62,
+          "endMs": 9983.7
+        },
+        {
+          "text": "ADHD",
+          "startMs": 9983.71,
+          "endMs": 10684.45
+        },
+        {
+          "text": "hidup",
+          "startMs": 10684.46,
+          "endMs": 11025.38
+        },
+        {
+          "text": "lebih",
+          "startMs": 11025.38,
+          "endMs": 11233.71
+        },
+        {
+          "text": "baik",
+          "startMs": 11233.71,
+          "endMs": 11546.21
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Kabar baiknya, ADHD bisa dikelola.",
+          "startMs": 100,
+          "endMs": 2628.42,
+          "words": [
+            {
+              "text": "Kabar",
+              "startMs": 100,
+              "endMs": 374.62,
+              "emph": false
+            },
+            {
+              "text": "baiknya,",
+              "startMs": 374.62,
+              "endMs": 933.33,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 1198.5,
+              "endMs": 1671.9499999999998,
+              "emph": true
+            },
+            {
+              "text": "bisa",
+              "startMs": 1671.96,
+              "endMs": 1993.92,
+              "emph": true
+            },
+            {
+              "text": "dikelola.",
+              "startMs": 1993.96,
+              "endMs": 2628.42,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Dukungan perilaku, penyesuaian",
+          "startMs": 3250.75,
+          "endMs": 5059.46,
+          "words": [
+            {
+              "text": "Dukungan",
+              "startMs": 3250.75,
+              "endMs": 3676.87,
+              "emph": true
+            },
+            {
+              "text": "perilaku,",
+              "startMs": 3676.88,
+              "endMs": 4254.55,
+              "emph": true
+            },
+            {
+              "text": "penyesuaian",
+              "startMs": 4500.75,
+              "endMs": 5059.46,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "di sekolah atau kerja,",
+          "startMs": 5059.46,
+          "endMs": 6176.88,
+          "words": [
+            {
+              "text": "di",
+              "startMs": 5059.46,
+              "endMs": 5116.29,
+              "emph": false
+            },
+            {
+              "text": "sekolah",
+              "startMs": 5116.29,
+              "endMs": 5447.71,
+              "emph": false
+            },
+            {
+              "text": "atau",
+              "startMs": 5447.71,
+              "endMs": 5712.88,
+              "emph": false
+            },
+            {
+              "text": "kerja,",
+              "startMs": 5712.88,
+              "endMs": 6176.88,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "keterampilan mengatur diri, dan",
+          "startMs": 6423.12,
+          "endMs": 8042.42,
+          "words": [
+            {
+              "text": "keterampilan",
+              "startMs": 6423.12,
+              "endMs": 6915.54,
+              "emph": true
+            },
+            {
+              "text": "mengatur",
+              "startMs": 6915.54,
+              "endMs": 7218.54,
+              "emph": true
+            },
+            {
+              "text": "diri,",
+              "startMs": 7218.54,
+              "endMs": 7616.25,
+              "emph": true
+            },
+            {
+              "text": "dan",
+              "startMs": 7881.46,
+              "endMs": 8042.42,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "obat sesuai resep dokter",
+          "startMs": 8042.42,
+          "endMs": 9159.83,
+          "words": [
+            {
+              "text": "obat",
+              "startMs": 8042.42,
+              "endMs": 8335.960000000001,
+              "emph": true
+            },
+            {
+              "text": "sesuai",
+              "startMs": 8336,
+              "endMs": 8620.08,
+              "emph": false
+            },
+            {
+              "text": "resep",
+              "startMs": 8620.08,
+              "endMs": 8885.2,
+              "emph": true
+            },
+            {
+              "text": "dokter",
+              "startMs": 8885.21,
+              "endMs": 9159.83,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "membantu penyandang ADHD",
+          "startMs": 9159.83,
+          "endMs": 10684.45,
+          "words": [
+            {
+              "text": "membantu",
+              "startMs": 9159.83,
+              "endMs": 9538.62,
+              "emph": false
+            },
+            {
+              "text": "penyandang",
+              "startMs": 9538.62,
+              "endMs": 9983.7,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 9983.71,
+              "endMs": 10684.45,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "hidup lebih baik.",
+          "startMs": 10684.46,
+          "endMs": 11546.21,
+          "words": [
+            {
+              "text": "hidup",
+              "startMs": 10684.46,
+              "endMs": 11025.38,
+              "emph": false
+            },
+            {
+              "text": "lebih",
+              "startMs": 11025.38,
+              "endMs": 11233.71,
+              "emph": false
+            },
+            {
+              "text": "baik.",
+              "startMs": 11233.71,
+              "endMs": 11546.21,
+              "emph": false
+            }
+          ]
+        }
+      ]
+    },
+    "ajakan": {
+      "audio": "audio/vo/vo-07.mp3",
+      "durationMs": 11280,
+      "words": [
+        {
+          "text": "Mari",
+          "startMs": 100,
+          "endMs": 374.62
+        },
+        {
+          "text": "ganti",
+          "startMs": 374.62,
+          "endMs": 677.6600000000001
+        },
+        {
+          "text": "label",
+          "startMs": 677.67,
+          "endMs": 933.3399999999999
+        },
+        {
+          "text": "malas",
+          "startMs": 933.33,
+          "endMs": 1350
+        },
+        {
+          "text": "dengan",
+          "startMs": 1350,
+          "endMs": 1690.92
+        },
+        {
+          "text": "empati",
+          "startMs": 1690.92,
+          "endMs": 2353.8
+        },
+        {
+          "text": "Dengarkan",
+          "startMs": 2976.12,
+          "endMs": 3629.54
+        },
+        {
+          "text": "pahami",
+          "startMs": 3904.17,
+          "endMs": 4491.29
+        },
+        {
+          "text": "dan",
+          "startMs": 4737.5,
+          "endMs": 4926.88
+        },
+        {
+          "text": "beri",
+          "startMs": 4926.88,
+          "endMs": 5097.34
+        },
+        {
+          "text": "kesempatan",
+          "startMs": 5097.33,
+          "endMs": 5826.5
+        },
+        {
+          "text": "Memahami",
+          "startMs": 6461,
+          "endMs": 6925
+        },
+        {
+          "text": "ADHD",
+          "startMs": 6925,
+          "endMs": 7464.79
+        },
+        {
+          "text": "adalah",
+          "startMs": 7464.79,
+          "endMs": 7786.75
+        },
+        {
+          "text": "langkah",
+          "startMs": 7786.75,
+          "endMs": 8099.25
+        },
+        {
+          "text": "pertama",
+          "startMs": 8099.25,
+          "endMs": 8468.54
+        },
+        {
+          "text": "menuju",
+          "startMs": 8468.54,
+          "endMs": 8762.080000000002
+        },
+        {
+          "text": "lingkungan",
+          "startMs": 8762.12,
+          "endMs": 9197.7
+        },
+        {
+          "text": "yang",
+          "startMs": 9197.71,
+          "endMs": 9301.88
+        },
+        {
+          "text": "lebih",
+          "startMs": 9301.88,
+          "endMs": 9510.21
+        },
+        {
+          "text": "ramah",
+          "startMs": 9510.21,
+          "endMs": 9803.75
+        },
+        {
+          "text": "untuk",
+          "startMs": 9803.79,
+          "endMs": 10144.710000000001
+        },
+        {
+          "text": "semua",
+          "startMs": 10144.71,
+          "endMs": 10637.13
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Mari ganti label malas",
+          "startMs": 100,
+          "endMs": 1350,
+          "words": [
+            {
+              "text": "Mari",
+              "startMs": 100,
+              "endMs": 374.62,
+              "emph": false
+            },
+            {
+              "text": "ganti",
+              "startMs": 374.62,
+              "endMs": 677.6600000000001,
+              "emph": false
+            },
+            {
+              "text": "label",
+              "startMs": 677.67,
+              "endMs": 933.3399999999999,
+              "emph": false
+            },
+            {
+              "text": "malas",
+              "startMs": 933.33,
+              "endMs": 1350,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "dengan empati.",
+          "startMs": 1350,
+          "endMs": 2353.8,
+          "words": [
+            {
+              "text": "dengan",
+              "startMs": 1350,
+              "endMs": 1690.92,
+              "emph": false
+            },
+            {
+              "text": "empati.",
+              "startMs": 1690.92,
+              "endMs": 2353.8,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Dengarkan, pahami, dan beri kesempatan.",
+          "startMs": 2976.12,
+          "endMs": 5826.5,
+          "words": [
+            {
+              "text": "Dengarkan,",
+              "startMs": 2976.12,
+              "endMs": 3629.54,
+              "emph": true
+            },
+            {
+              "text": "pahami,",
+              "startMs": 3904.17,
+              "endMs": 4491.29,
+              "emph": true
+            },
+            {
+              "text": "dan",
+              "startMs": 4737.5,
+              "endMs": 4926.88,
+              "emph": false
+            },
+            {
+              "text": "beri",
+              "startMs": 4926.88,
+              "endMs": 5097.34,
+              "emph": true
+            },
+            {
+              "text": "kesempatan.",
+              "startMs": 5097.33,
+              "endMs": 5826.5,
+              "emph": true
+            }
+          ]
+        },
+        {
+          "text": "Memahami ADHD adalah",
+          "startMs": 6461,
+          "endMs": 7786.75,
+          "words": [
+            {
+              "text": "Memahami",
+              "startMs": 6461,
+              "endMs": 6925,
+              "emph": false
+            },
+            {
+              "text": "ADHD",
+              "startMs": 6925,
+              "endMs": 7464.79,
+              "emph": true
+            },
+            {
+              "text": "adalah",
+              "startMs": 7464.79,
+              "endMs": 7786.75,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "langkah pertama menuju lingkungan",
+          "startMs": 7786.75,
+          "endMs": 9197.7,
+          "words": [
+            {
+              "text": "langkah",
+              "startMs": 7786.75,
+              "endMs": 8099.25,
+              "emph": true
+            },
+            {
+              "text": "pertama",
+              "startMs": 8099.25,
+              "endMs": 8468.54,
+              "emph": true
+            },
+            {
+              "text": "menuju",
+              "startMs": 8468.54,
+              "endMs": 8762.080000000002,
+              "emph": false
+            },
+            {
+              "text": "lingkungan",
+              "startMs": 8762.12,
+              "endMs": 9197.7,
+              "emph": false
+            }
+          ]
+        },
+        {
+          "text": "yang lebih ramah untuk semua.",
+          "startMs": 9197.71,
+          "endMs": 10637.13,
+          "words": [
+            {
+              "text": "yang",
+              "startMs": 9197.71,
+              "endMs": 9301.88,
+              "emph": false
+            },
+            {
+              "text": "lebih",
+              "startMs": 9301.88,
+              "endMs": 9510.21,
+              "emph": false
+            },
+            {
+              "text": "ramah",
+              "startMs": 9510.21,
+              "endMs": 9803.75,
+              "emph": false
+            },
+            {
+              "text": "untuk",
+              "startMs": 9803.79,
+              "endMs": 10144.710000000001,
+              "emph": false
+            },
+            {
+              "text": "semua.",
+              "startMs": 10144.71,
+              "endMs": 10637.13,
+              "emph": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

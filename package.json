@@ -1,0 +1,29 @@
+{
+  "name": "adhd-motion-graphic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motion graphic edukasi ADHD 90 detik format TikTok (Remotion)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "vo": "python scripts/generate_vo.py",
+    "timing": "node scripts/build_timing.mjs",
+    "audio": "python scripts/generate_music.py",
+    "render": "remotion render src/index.ts ADHDTikTok out/adhd-tiktok.mp4 --codec=h264 --crf=18 --audio-bitrate=192k",
+    "cover": "remotion still src/index.ts ADHDTikTok out/adhd-cover.png --frame=2600",
+    "srt": "node scripts/export_srt.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "music-metadata": "11.9.0",
+    "typescript": "5.9.3"
+  }
+}

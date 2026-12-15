@@ -1,0 +1,994 @@
+{
+  "voice": "id-ID-GadisNeural",
+  "rate": "+32%",
+  "pitch": "+0Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "audio/vo/vo-01.mp3",
+      "spoken": "Sulit fokus, mudah teralih, atau sering menunda? Mungkin itu bukan sekadar malas.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Sulit",
+          "startMs": 100.0,
+          "durationMs": 331.46
+        },
+        {
+          "text": "fokus",
+          "startMs": 431.46,
+          "durationMs": 539.79
+        },
+        {
+          "text": "mudah",
+          "startMs": 1207.96,
+          "durationMs": 255.67
+        },
+        {
+          "text": "teralih",
+          "startMs": 1463.62,
+          "durationMs": 549.25
+        },
+        {
+          "text": "atau",
+          "startMs": 2249.62,
+          "durationMs": 246.21
+        },
+        {
+          "text": "sering",
+          "startMs": 2495.83,
+          "durationMs": 255.67
+        },
+        {
+          "text": "menunda",
+          "startMs": 2751.5,
+          "durationMs": 501.88
+        },
+        {
+          "text": "Mungkin",
+          "startMs": 3875.75,
+          "durationMs": 331.46
+        },
+        {
+          "text": "itu",
+          "startMs": 4207.21,
+          "durationMs": 284.08
+        },
+        {
+          "text": "bukan",
+          "startMs": 4491.29,
+          "durationMs": 340.92
+        },
+        {
+          "text": "sekadar",
+          "startMs": 4832.21,
+          "durationMs": 378.79
+        },
+        {
+          "text": "malas",
+          "startMs": 5211.0,
+          "durationMs": 568.17
+        }
+      ],
+      "speechEndMs": 5779.17
+    },
+    {
+      "id": "definisi",
+      "file": "audio/vo/vo-02.mp3",
+      "spoken": "A De Ha De adalah kondisi perkembangan saraf yang memengaruhi cara otak mengatur perhatian, energi, dan impuls. Bisa dialami anak-anak hingga dewasa.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 100.0,
+          "durationMs": 132.58
+        },
+        {
+          "text": "De",
+          "startMs": 232.58,
+          "durationMs": 123.08
+        },
+        {
+          "text": "Ha",
+          "startMs": 355.67,
+          "durationMs": 161.0
+        },
+        {
+          "text": "De",
+          "startMs": 516.67,
+          "durationMs": 104.17
+        },
+        {
+          "text": "adalah",
+          "startMs": 620.83,
+          "durationMs": 303.04
+        },
+        {
+          "text": "kondisi",
+          "startMs": 923.88,
+          "durationMs": 369.29
+        },
+        {
+          "text": "perkembangan",
+          "startMs": 1293.17,
+          "durationMs": 388.25
+        },
+        {
+          "text": "saraf",
+          "startMs": 1681.46,
+          "durationMs": 350.38
+        },
+        {
+          "text": "yang",
+          "startMs": 2031.83,
+          "durationMs": 85.21
+        },
+        {
+          "text": "memengaruhi",
+          "startMs": 2117.04,
+          "durationMs": 445.08
+        },
+        {
+          "text": "cara",
+          "startMs": 2562.12,
+          "durationMs": 255.67
+        },
+        {
+          "text": "otak",
+          "startMs": 2817.79,
+          "durationMs": 312.5
+        },
+        {
+          "text": "mengatur",
+          "startMs": 3130.29,
+          "durationMs": 284.08
+        },
+        {
+          "text": "perhatian",
+          "startMs": 3414.38,
+          "durationMs": 587.12
+        },
+        {
+          "text": "energi",
+          "startMs": 4285.62,
+          "durationMs": 596.58
+        },
+        {
+          "text": "dan",
+          "startMs": 5100.0,
+          "durationMs": 198.88
+        },
+        {
+          "text": "impuls",
+          "startMs": 5298.88,
+          "durationMs": 700.75
+        },
+        {
+          "text": "Bisa",
+          "startMs": 6621.96,
+          "durationMs": 340.92
+        },
+        {
+          "text": "dialami",
+          "startMs": 6962.88,
+          "durationMs": 416.67
+        },
+        {
+          "text": "anak-anak",
+          "startMs": 7379.54,
+          "durationMs": 549.25
+        },
+        {
+          "text": "hingga",
+          "startMs": 7928.79,
+          "durationMs": 397.71
+        },
+        {
+          "text": "dewasa",
+          "startMs": 8326.5,
+          "durationMs": 587.12
+        }
+      ],
+      "speechEndMs": 8913.62
+    },
+    {
+      "id": "pola",
+      "file": "audio/vo/vo-03.mp3",
+      "spoken": "Ada tiga pola utama. Pertama, inatentif: sulit fokus, mudah lupa detail, sering kehilangan barang. Kedua, hiperaktif-impulsif: gelisah, banyak bicara, bertindak sebelum berpikir. Ketiga, gabungan keduanya. Tiap orang bisa berbeda.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Ada",
+          "startMs": 100.0,
+          "durationMs": 265.17
+        },
+        {
+          "text": "tiga",
+          "startMs": 365.17,
+          "durationMs": 321.96
+        },
+        {
+          "text": "pola",
+          "startMs": 687.12,
+          "durationMs": 312.5
+        },
+        {
+          "text": "utama",
+          "startMs": 999.62,
+          "durationMs": 568.17
+        },
+        {
+          "text": "Pertama",
+          "startMs": 2190.17,
+          "durationMs": 634.46
+        },
+        {
+          "text": "inatentif",
+          "startMs": 3061.38,
+          "durationMs": 776.5
+        },
+        {
+          "text": "sulit",
+          "startMs": 4055.67,
+          "durationMs": 312.5
+        },
+        {
+          "text": "fokus",
+          "startMs": 4368.17,
+          "durationMs": 549.25
+        },
+        {
+          "text": "mudah",
+          "startMs": 5154.17,
+          "durationMs": 265.17
+        },
+        {
+          "text": "lupa",
+          "startMs": 5419.33,
+          "durationMs": 236.71
+        },
+        {
+          "text": "detail",
+          "startMs": 5656.04,
+          "durationMs": 482.96
+        },
+        {
+          "text": "sering",
+          "startMs": 6337.88,
+          "durationMs": 350.38
+        },
+        {
+          "text": "kehilangan",
+          "startMs": 6688.25,
+          "durationMs": 473.5
+        },
+        {
+          "text": "barang",
+          "startMs": 7161.75,
+          "durationMs": 464.0
+        },
+        {
+          "text": "Kedua",
+          "startMs": 8260.21,
+          "durationMs": 520.83
+        },
+        {
+          "text": "hiperaktif-impulsif",
+          "startMs": 9027.29,
+          "durationMs": 1344.71
+        },
+        {
+          "text": "gelisah",
+          "startMs": 10637.12,
+          "durationMs": 539.79
+        },
+        {
+          "text": "banyak",
+          "startMs": 11461.0,
+          "durationMs": 312.5
+        },
+        {
+          "text": "bicara",
+          "startMs": 11773.5,
+          "durationMs": 530.29
+        },
+        {
+          "text": "bertindak",
+          "startMs": 12521.58,
+          "durationMs": 511.38
+        },
+        {
+          "text": "sebelum",
+          "startMs": 13032.96,
+          "durationMs": 378.79
+        },
+        {
+          "text": "berpikir",
+          "startMs": 13411.75,
+          "durationMs": 549.25
+        },
+        {
+          "text": "Ketiga",
+          "startMs": 14595.46,
+          "durationMs": 606.04
+        },
+        {
+          "text": "gabungan",
+          "startMs": 15457.21,
+          "durationMs": 492.42
+        },
+        {
+          "text": "keduanya",
+          "startMs": 15949.62,
+          "durationMs": 681.83
+        },
+        {
+          "text": "Tiap",
+          "startMs": 17265.92,
+          "durationMs": 236.75
+        },
+        {
+          "text": "orang",
+          "startMs": 17502.67,
+          "durationMs": 303.0
+        },
+        {
+          "text": "bisa",
+          "startMs": 17805.67,
+          "durationMs": 321.96
+        },
+        {
+          "text": "berbeda",
+          "startMs": 18127.67,
+          "durationMs": 549.25
+        }
+      ],
+      "speechEndMs": 18676.92
+    },
+    {
+      "id": "fokus",
+      "file": "audio/vo/vo-04.mp3",
+      "spoken": "Ingat, A De Ha De bukan berarti tidak bisa fokus sama sekali. Banyak orang dengan A De Ha De bisa sangat tenggelam pada hal yang menarik. Namun, ini bukan patokan diagnosis.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Ingat",
+          "startMs": 100.0,
+          "durationMs": 388.25
+        },
+        {
+          "text": "A",
+          "startMs": 838.62,
+          "durationMs": 94.71
+        },
+        {
+          "text": "De",
+          "startMs": 933.33,
+          "durationMs": 113.62
+        },
+        {
+          "text": "Ha",
+          "startMs": 1046.96,
+          "durationMs": 142.04
+        },
+        {
+          "text": "De",
+          "startMs": 1189.0,
+          "durationMs": 94.71
+        },
+        {
+          "text": "bukan",
+          "startMs": 1283.71,
+          "durationMs": 265.17
+        },
+        {
+          "text": "berarti",
+          "startMs": 1548.88,
+          "durationMs": 388.25
+        },
+        {
+          "text": "tidak",
+          "startMs": 1937.12,
+          "durationMs": 265.17
+        },
+        {
+          "text": "bisa",
+          "startMs": 2202.29,
+          "durationMs": 198.83
+        },
+        {
+          "text": "fokus",
+          "startMs": 2401.12,
+          "durationMs": 359.83
+        },
+        {
+          "text": "sama",
+          "startMs": 2761.0,
+          "durationMs": 227.25
+        },
+        {
+          "text": "sekali",
+          "startMs": 2988.25,
+          "durationMs": 482.96
+        },
+        {
+          "text": "Banyak",
+          "startMs": 4093.54,
+          "durationMs": 303.04
+        },
+        {
+          "text": "orang",
+          "startMs": 4396.58,
+          "durationMs": 293.54
+        },
+        {
+          "text": "dengan",
+          "startMs": 4690.17,
+          "durationMs": 236.71
+        },
+        {
+          "text": "A",
+          "startMs": 4926.88,
+          "durationMs": 151.5
+        },
+        {
+          "text": "De",
+          "startMs": 5078.42,
+          "durationMs": 113.62
+        },
+        {
+          "text": "Ha",
+          "startMs": 5192.04,
+          "durationMs": 161.0
+        },
+        {
+          "text": "De",
+          "startMs": 5353.04,
+          "durationMs": 104.17
+        },
+        {
+          "text": "bisa",
+          "startMs": 5457.21,
+          "durationMs": 246.21
+        },
+        {
+          "text": "sangat",
+          "startMs": 5703.42,
+          "durationMs": 246.21
+        },
+        {
+          "text": "tenggelam",
+          "startMs": 5949.62,
+          "durationMs": 359.83
+        },
+        {
+          "text": "pada",
+          "startMs": 6309.46,
+          "durationMs": 246.21
+        },
+        {
+          "text": "hal",
+          "startMs": 6555.67,
+          "durationMs": 217.79
+        },
+        {
+          "text": "yang",
+          "startMs": 6773.5,
+          "durationMs": 142.04
+        },
+        {
+          "text": "menarik",
+          "startMs": 6915.54,
+          "durationMs": 350.38
+        },
+        {
+          "text": "Namun",
+          "startMs": 7900.38,
+          "durationMs": 473.5
+        },
+        {
+          "text": "ini",
+          "startMs": 8695.83,
+          "durationMs": 217.79
+        },
+        {
+          "text": "bukan",
+          "startMs": 8913.62,
+          "durationMs": 293.54
+        },
+        {
+          "text": "patokan",
+          "startMs": 9207.21,
+          "durationMs": 397.71
+        },
+        {
+          "text": "diagnosis",
+          "startMs": 9604.92,
+          "durationMs": 833.33
+        }
+      ],
+      "speechEndMs": 10438.25
+    },
+    {
+      "id": "evaluasi",
+      "file": "audio/vo/vo-05.mp3",
+      "spoken": "Gejala A De Ha De muncul sebelum usia dua belas tahun, berlangsung lama, dan mengganggu sekolah, pekerjaan, serta hubungan. Diagnosis ditegakkan psikolog atau psikiater lewat evaluasi menyeluruh, bukan kuis internet.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Gejala",
+          "startMs": 100.0,
+          "durationMs": 435.62
+        },
+        {
+          "text": "A",
+          "startMs": 535.62,
+          "durationMs": 132.54
+        },
+        {
+          "text": "De",
+          "startMs": 668.17,
+          "durationMs": 123.12
+        },
+        {
+          "text": "Ha",
+          "startMs": 791.29,
+          "durationMs": 132.58
+        },
+        {
+          "text": "De",
+          "startMs": 923.88,
+          "durationMs": 94.67
+        },
+        {
+          "text": "muncul",
+          "startMs": 1018.54,
+          "durationMs": 369.33
+        },
+        {
+          "text": "sebelum",
+          "startMs": 1387.88,
+          "durationMs": 274.62
+        },
+        {
+          "text": "usia",
+          "startMs": 1662.5,
+          "durationMs": 293.54
+        },
+        {
+          "text": "dua",
+          "startMs": 1956.04,
+          "durationMs": 236.75
+        },
+        {
+          "text": "belas",
+          "startMs": 2192.79,
+          "durationMs": 179.92
+        },
+        {
+          "text": "tahun",
+          "startMs": 2372.71,
+          "durationMs": 397.71
+        },
+        {
+          "text": "berlangsung",
+          "startMs": 3026.12,
+          "durationMs": 416.67
+        },
+        {
+          "text": "lama",
+          "startMs": 3442.79,
+          "durationMs": 426.12
+        },
+        {
+          "text": "dan",
+          "startMs": 4067.79,
+          "durationMs": 161.0
+        },
+        {
+          "text": "mengganggu",
+          "startMs": 4228.79,
+          "durationMs": 378.79
+        },
+        {
+          "text": "sekolah",
+          "startMs": 4607.58,
+          "durationMs": 473.5
+        },
+        {
+          "text": "pekerjaan",
+          "startMs": 5298.88,
+          "durationMs": 748.12
+        },
+        {
+          "text": "serta",
+          "startMs": 6198.5,
+          "durationMs": 350.38
+        },
+        {
+          "text": "hubungan",
+          "startMs": 6548.88,
+          "durationMs": 606.04
+        },
+        {
+          "text": "Diagnosis",
+          "startMs": 7777.29,
+          "durationMs": 606.04
+        },
+        {
+          "text": "ditegakkan",
+          "startMs": 8383.33,
+          "durationMs": 435.62
+        },
+        {
+          "text": "psikolog",
+          "startMs": 8818.96,
+          "durationMs": 435.58
+        },
+        {
+          "text": "atau",
+          "startMs": 9254.54,
+          "durationMs": 303.04
+        },
+        {
+          "text": "psikiater",
+          "startMs": 9557.58,
+          "durationMs": 539.75
+        },
+        {
+          "text": "lewat",
+          "startMs": 10097.33,
+          "durationMs": 246.21
+        },
+        {
+          "text": "evaluasi",
+          "startMs": 10343.54,
+          "durationMs": 520.83
+        },
+        {
+          "text": "menyeluruh",
+          "startMs": 10864.38,
+          "durationMs": 549.25
+        },
+        {
+          "text": "bukan",
+          "startMs": 11640.92,
+          "durationMs": 255.67
+        },
+        {
+          "text": "kuis",
+          "startMs": 11896.58,
+          "durationMs": 284.08
+        },
+        {
+          "text": "internet",
+          "startMs": 12180.67,
+          "durationMs": 530.29
+        }
+      ],
+      "speechEndMs": 12710.96
+    },
+    {
+      "id": "dukungan",
+      "file": "audio/vo/vo-06.mp3",
+      "spoken": "Kabar baiknya, A De Ha De bisa dikelola. Dukungan perilaku, penyesuaian di sekolah atau kerja, keterampilan mengatur diri, dan obat sesuai resep dokter membantu penyandang A De Ha De hidup lebih baik.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Kabar",
+          "startMs": 100.0,
+          "durationMs": 274.62
+        },
+        {
+          "text": "baiknya",
+          "startMs": 374.62,
+          "durationMs": 558.71
+        },
+        {
+          "text": "A",
+          "startMs": 1198.5,
+          "durationMs": 94.67
+        },
+        {
+          "text": "De",
+          "startMs": 1293.17,
+          "durationMs": 113.62
+        },
+        {
+          "text": "Ha",
+          "startMs": 1406.83,
+          "durationMs": 151.5
+        },
+        {
+          "text": "De",
+          "startMs": 1558.33,
+          "durationMs": 113.62
+        },
+        {
+          "text": "bisa",
+          "startMs": 1671.96,
+          "durationMs": 321.96
+        },
+        {
+          "text": "dikelola",
+          "startMs": 1993.96,
+          "durationMs": 634.46
+        },
+        {
+          "text": "Dukungan",
+          "startMs": 3250.75,
+          "durationMs": 426.12
+        },
+        {
+          "text": "perilaku",
+          "startMs": 3676.88,
+          "durationMs": 577.67
+        },
+        {
+          "text": "penyesuaian",
+          "startMs": 4500.75,
+          "durationMs": 558.71
+        },
+        {
+          "text": "di",
+          "startMs": 5059.46,
+          "durationMs": 56.83
+        },
+        {
+          "text": "sekolah",
+          "startMs": 5116.29,
+          "durationMs": 331.42
+        },
+        {
+          "text": "atau",
+          "startMs": 5447.71,
+          "durationMs": 265.17
+        },
+        {
+          "text": "kerja",
+          "startMs": 5712.88,
+          "durationMs": 464.0
+        },
+        {
+          "text": "keterampilan",
+          "startMs": 6423.12,
+          "durationMs": 492.42
+        },
+        {
+          "text": "mengatur",
+          "startMs": 6915.54,
+          "durationMs": 303.0
+        },
+        {
+          "text": "diri",
+          "startMs": 7218.54,
+          "durationMs": 397.71
+        },
+        {
+          "text": "dan",
+          "startMs": 7881.46,
+          "durationMs": 160.96
+        },
+        {
+          "text": "obat",
+          "startMs": 8042.42,
+          "durationMs": 293.54
+        },
+        {
+          "text": "sesuai",
+          "startMs": 8336.0,
+          "durationMs": 284.08
+        },
+        {
+          "text": "resep",
+          "startMs": 8620.08,
+          "durationMs": 265.12
+        },
+        {
+          "text": "dokter",
+          "startMs": 8885.21,
+          "durationMs": 274.62
+        },
+        {
+          "text": "membantu",
+          "startMs": 9159.83,
+          "durationMs": 378.79
+        },
+        {
+          "text": "penyandang",
+          "startMs": 9538.62,
+          "durationMs": 445.08
+        },
+        {
+          "text": "A",
+          "startMs": 9983.71,
+          "durationMs": 303.04
+        },
+        {
+          "text": "De",
+          "startMs": 10286.75,
+          "durationMs": 123.08
+        },
+        {
+          "text": "Ha",
+          "startMs": 10409.83,
+          "durationMs": 161.0
+        },
+        {
+          "text": "De",
+          "startMs": 10570.83,
+          "durationMs": 113.62
+        },
+        {
+          "text": "hidup",
+          "startMs": 10684.46,
+          "durationMs": 340.92
+        },
+        {
+          "text": "lebih",
+          "startMs": 11025.38,
+          "durationMs": 208.33
+        },
+        {
+          "text": "baik",
+          "startMs": 11233.71,
+          "durationMs": 312.5
+        }
+      ],
+      "speechEndMs": 11546.21
+    },
+    {
+      "id": "ajakan",
+      "file": "audio/vo/vo-07.mp3",
+      "spoken": "Mari ganti label malas dengan empati. Dengarkan, pahami, dan beri kesempatan. Memahami A De Ha De adalah langkah pertama menuju lingkungan yang lebih ramah untuk semua.",
+      "voice": "id-ID-GadisNeural",
+      "rate": "+32%",
+      "pitch": "+0Hz",
+      "words": [
+        {
+          "text": "Mari",
+          "startMs": 100.0,
+          "durationMs": 274.62
+        },
+        {
+          "text": "ganti",
+          "startMs": 374.62,
+          "durationMs": 303.04
+        },
+        {
+          "text": "label",
+          "startMs": 677.67,
+          "durationMs": 255.67
+        },
+        {
+          "text": "malas",
+          "startMs": 933.33,
+          "durationMs": 416.67
+        },
+        {
+          "text": "dengan",
+          "startMs": 1350.0,
+          "durationMs": 340.92
+        },
+        {
+          "text": "empati",
+          "startMs": 1690.92,
+          "durationMs": 662.88
+        },
+        {
+          "text": "Dengarkan",
+          "startMs": 2976.12,
+          "durationMs": 653.42
+        },
+        {
+          "text": "pahami",
+          "startMs": 3904.17,
+          "durationMs": 587.12
+        },
+        {
+          "text": "dan",
+          "startMs": 4737.5,
+          "durationMs": 189.38
+        },
+        {
+          "text": "beri",
+          "startMs": 4926.88,
+          "durationMs": 170.46
+        },
+        {
+          "text": "kesempatan",
+          "startMs": 5097.33,
+          "durationMs": 729.17
+        },
+        {
+          "text": "Memahami",
+          "startMs": 6461.0,
+          "durationMs": 464.0
+        },
+        {
+          "text": "A",
+          "startMs": 6925.0,
+          "durationMs": 142.04
+        },
+        {
+          "text": "De",
+          "startMs": 7067.04,
+          "durationMs": 123.12
+        },
+        {
+          "text": "Ha",
+          "startMs": 7190.17,
+          "durationMs": 170.46
+        },
+        {
+          "text": "De",
+          "startMs": 7360.62,
+          "durationMs": 104.17
+        },
+        {
+          "text": "adalah",
+          "startMs": 7464.79,
+          "durationMs": 321.96
+        },
+        {
+          "text": "langkah",
+          "startMs": 7786.75,
+          "durationMs": 312.5
+        },
+        {
+          "text": "pertama",
+          "startMs": 8099.25,
+          "durationMs": 369.29
+        },
+        {
+          "text": "menuju",
+          "startMs": 8468.54,
+          "durationMs": 293.54
+        },
+        {
+          "text": "lingkungan",
+          "startMs": 8762.12,
+          "durationMs": 435.58
+        },
+        {
+          "text": "yang",
+          "startMs": 9197.71,
+          "durationMs": 104.17
+        },
+        {
+          "text": "lebih",
+          "startMs": 9301.88,
+          "durationMs": 208.33
+        },
+        {
+          "text": "ramah",
+          "startMs": 9510.21,
+          "durationMs": 293.54
+        },
+        {
+          "text": "untuk",
+          "startMs": 9803.79,
+          "durationMs": 340.92
+        },
+        {
+          "text": "semua",
+          "startMs": 10144.71,
+          "durationMs": 492.42
+        }
+      ],
+      "speechEndMs": 10637.13
+    }
+  ]
+}

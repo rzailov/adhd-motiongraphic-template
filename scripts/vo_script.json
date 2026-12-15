@@ -1,0 +1,119 @@
+{
+  "voice": "id-ID-GadisNeural",
+  "rate": "+32%",
+  "pitch": "+0Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook",
+      "file": "vo-01.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "Sulit fokus, mudah teralih, atau sering menunda? Mungkin itu bukan sekadar malas.",
+      "phrases": [
+        "Sulit *fokus*, mudah *teralih*,",
+        "atau sering *menunda*?",
+        "Mungkin itu *bukan* sekadar *malas*."
+      ]
+    },
+    {
+      "id": "definisi",
+      "title": "Apa itu ADHD?",
+      "file": "vo-02.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "A De Ha De adalah kondisi perkembangan saraf yang memengaruhi cara otak mengatur perhatian, energi, dan impuls. Bisa dialami anak-anak hingga dewasa.",
+      "phrases": [
+        "*ADHD* adalah kondisi *perkembangan saraf*",
+        "yang memengaruhi cara otak mengatur",
+        "*perhatian*, *energi*, dan *impuls*.",
+        "Bisa dialami *anak-anak* hingga *dewasa*."
+      ]
+    },
+    {
+      "id": "pola",
+      "title": "Tiga pola utama",
+      "file": "vo-03.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "Ada tiga pola utama. Pertama, inatentif: sulit fokus, mudah lupa detail, sering kehilangan barang. Kedua, hiperaktif-impulsif: gelisah, banyak bicara, bertindak sebelum berpikir. Ketiga, gabungan keduanya. Tiap orang bisa berbeda.",
+      "phrases": [
+        "Ada *tiga pola* utama.",
+        "Pertama, *inatentif*: sulit fokus,",
+        "mudah lupa detail, sering",
+        "kehilangan barang.",
+        "Kedua, *hiperaktif-impulsif*: gelisah,",
+        "banyak bicara, bertindak",
+        "sebelum berpikir.",
+        "Ketiga, *gabungan* keduanya.",
+        "Tiap orang bisa *berbeda*."
+      ]
+    },
+    {
+      "id": "fokus",
+      "title": "Bukan sekadar malas",
+      "file": "vo-04.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "Ingat, A De Ha De bukan berarti tidak bisa fokus sama sekali. Banyak orang dengan A De Ha De bisa sangat tenggelam pada hal yang menarik. Namun, ini bukan patokan diagnosis.",
+      "phrases": [
+        "Ingat, *ADHD* bukan berarti",
+        "tidak bisa fokus sama sekali.",
+        "Banyak orang dengan *ADHD*",
+        "bisa sangat *tenggelam* pada hal yang menarik.",
+        "Namun, ini *bukan patokan diagnosis*."
+      ]
+    },
+    {
+      "id": "evaluasi",
+      "title": "Kapan perlu evaluasi?",
+      "file": "vo-05.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "Gejala A De Ha De muncul sebelum usia dua belas tahun, berlangsung lama, dan mengganggu sekolah, pekerjaan, serta hubungan. Diagnosis ditegakkan psikolog atau psikiater lewat evaluasi menyeluruh, bukan kuis internet.",
+      "phrases": [
+        "Gejala *ADHD* muncul",
+        "sebelum usia *dua belas tahun*,",
+        "*berlangsung lama*, dan mengganggu",
+        "*sekolah*, *pekerjaan*,",
+        "serta *hubungan*.",
+        "Diagnosis ditegakkan *psikolog*",
+        "atau *psikiater* lewat",
+        "*evaluasi menyeluruh*, bukan kuis internet."
+      ]
+    },
+    {
+      "id": "dukungan",
+      "title": "Bisa dikelola",
+      "file": "vo-06.mp3",
+      "lead": 6,
+      "tail": 10,
+      "spoken": "Kabar baiknya, A De Ha De bisa dikelola. Dukungan perilaku, penyesuaian di sekolah atau kerja, keterampilan mengatur diri, dan obat sesuai resep dokter membantu penyandang A De Ha De hidup lebih baik.",
+      "phrases": [
+        "Kabar baiknya, *ADHD bisa dikelola*.",
+        "*Dukungan perilaku*, penyesuaian",
+        "di sekolah atau kerja,",
+        "*keterampilan mengatur diri*, dan",
+        "*obat* sesuai *resep dokter*",
+        "membantu penyandang *ADHD*",
+        "hidup lebih baik."
+      ]
+    },
+    {
+      "id": "ajakan",
+      "title": "Ajakan",
+      "file": "vo-07.mp3",
+      "lead": 6,
+      "tail": 90,
+      "spoken": "Mari ganti label malas dengan empati. Dengarkan, pahami, dan beri kesempatan. Memahami A De Ha De adalah langkah pertama menuju lingkungan yang lebih ramah untuk semua.",
+      "phrases": [
+        "Mari ganti label malas",
+        "dengan *empati*.",
+        "*Dengarkan*, *pahami*, dan *beri kesempatan*.",
+        "Memahami *ADHD* adalah",
+        "*langkah pertama* menuju lingkungan",
+        "yang lebih ramah untuk semua."
+      ]
+    }
+  ]
+}
